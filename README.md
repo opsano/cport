@@ -247,4 +247,3 @@ About 4 weeks of part-time work. If behind, cut Phase 10 down to Gouraud shading
 | [Xlib Programming Manual](https://tronche.com/gui/x/xlib/) | Reference for every X11 call used | 7, 8 |
 | `man` pages (`man XPutImage`, `man clock_gettime`) | Exact behavior of functions, offline | 7, 8 |
 | [OSTEP](https://pages.cs.wisc.edu/~remzi/OSTEP/) | OS reading alongside the project: processes, memory, I/O | Background |
-| Tsoding streams | Watching someone else hit and debug the same problems | Any |
