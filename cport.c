@@ -15,8 +15,8 @@ int main(void){
 	fprintf(f,"P6\n");
 	fprintf(f,"%d %d\n",width, height);
 	fprintf(f,"255\n");
-	for(int i = 0; i < height; ++i){
-		for(int j = 0; j < width; ++j){
+	for(uint32_t i = 0; i < height; ++i){
+		for(uint32_t j = 0; j < width; ++j){
 			if((i/factor + j/factor)%2){
 			fputc(0xff, f);
 			fputc(0x00, f);
