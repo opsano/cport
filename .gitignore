@@ -53,3 +53,9 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# PPM output files
+*.ppm
+
+# Final Executable
+cport

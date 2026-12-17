@@ -16,18 +16,12 @@ int main(void){
 	fprintf(f,"%d %d\n",width, height);
 	fprintf(f,"255\n");
 	for(uint32_t i = 0; i < height; ++i){
+		uint32_t progress = (float)(i)/height * 255;
 		for(uint32_t j = 0; j < width; ++j){
-			if((i/factor + j/factor)%2){
-			fputc(0xff, f);
+			fputc(0xff - progress, f);
 			fputc(0x00, f);
-			fputc(0x00, f);
-			}
-			else{
-			fputc(0x00, f);
-			fputc(0x00, f);
-			fputc(0x00, f);
-
-			}
+			fputc(0x00 + progress, f);
+			
 		}
 	}
 	fclose(f);
