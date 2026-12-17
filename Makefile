@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -g
 TARGET = cport
-OBJS = $(wildcard *.o)
+OBJS = $(wildcard *.o) $(wildcard *.ppm) $(wildcard *.out)
 
 default: $(TARGET)
 
