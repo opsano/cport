@@ -1,4 +1,7 @@
-#include "cimports.h"
+#include <stdint.h>
+#include <stdlib.h>
+#include <stdio.h>
+#include <math.h>
 #include "vecmath.h"
 #include "model.h"
 #include "raster.h"
@@ -16,9 +19,9 @@ int main(void){
 		for(uint32_t i = 0; i < height; ++i){
 		uint32_t progress = (float)(i)/height * 255;
 		for(uint32_t j = 0; j < width; ++j){
-			pix.red = 0xff - progress;
+			pix.red   = 0xff - progress;
 			pix.green = 0x00;
-			pix.blue = 0x00 + progress;	
+			pix.blue  = 0x00 + progress;	
 			draw_pixel_to_file(f, pix);	
 		}
 	}

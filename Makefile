@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -g -Wextra
 TARGET = cport
-OBJS = $(wildcard *.o)
+OBJS = model.o raster.o vecmath.o
 OUT = $(wildcard *.ppm) $(wildcard *.out)
 
 default: $(TARGET)
