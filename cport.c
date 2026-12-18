@@ -9,9 +9,8 @@
 int main(void){
 	char *path = "out.ppm";
 	FILE *f = fopen(path, "wb");
-	uint16_t factor = 60;
-	uint32_t width = 16*factor;
-	uint32_t height = 9*factor;
+	const uint32_t width = 960;
+	const uint32_t height = 540;
 	fprintf(f,"P6\n");
 	fprintf(f,"%d %d\n",width, height);
 	fprintf(f,"255\n");

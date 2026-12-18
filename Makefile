@@ -16,6 +16,7 @@ $(TARGET): $(OBJS)
 
 run: $(TARGET)
 	./$(TARGET)
-
+	feh *.ppm
+	
 clean:
 	rm $(TARGET) $(OBJS) $(OUT)
