@@ -59,3 +59,6 @@ dkms.conf
 
 # Final Executable
 cport
+
+# Temporary VIM swp files
+*.swp
